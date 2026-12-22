@@ -1,0 +1,5 @@
+Q4_K_M_p128_n128_t4 | VmHWM:	  757012 kB
+Q4_K_M_p128_n128_tBest | VmHWM:	  756992 kB
+Q8_0_p128_n128_t4 | VmHWM:	 1236188 kB
+Q8_0_p128_n128_tBest | VmHWM:	 1236212 kB
+Q4_K_M_p512_n128_tBest | VmHWM:	  756836 kB

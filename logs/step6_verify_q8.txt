@@ -1,0 +1,27 @@
+0.00.001.846 I llama_completion: llama backend init
+0.00.003.173 I llama_completion: load the model and apply lora adapter, if any
+0.00.506.419 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.01.857.274 I cmn          init: llama threadpool init, n_threads = 4
+0.01.921.835 I 
+0.01.922.061 I system_info: n_threads = 4 (n_threads_batch = 4) / 8 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+0.01.922.085 I 
+0.01.922.686 I sampler seed: 1232999982
+0.01.922.708 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.01.922.715 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+0.01.922.716 I generate: n_ctx = 32768, n_batch = 2048, n_predict = 16, n_keep = 0
+0.01.922.716 I 
+Rewrite the following casual message into a clear and professional email to a university professor explaining why the team needs two additional days to complete the mobile benchmarking assignment. Mention that we are running on-device inference tests across multiple thread counts, verifying time to first token, measuring peak memory usage under real Android constraints, and checking whether thermal throttling affects sustained generation speed when users send back-to-back messages on an offline keyboard. Include in the email the specific constraints and benefits of the work and how it align
+
+0.02.657.337 I common_perf_print:    sampling time =       3.30 ms
+0.02.657.338 I common_perf_print:    samplers time =       1.56 ms /    99 tokens
+0.02.657.340 I common_perf_print:        load time =    1208.62 ms
+0.02.657.342 I common_perf_print: prompt eval time =     398.31 ms /    83 tokens (    4.80 ms per token,   208.38 tokens per second)
+0.02.657.344 I common_perf_print:        eval time =     306.92 ms /    15 runs   (   20.46 ms per token,    48.87 tokens per second)
+0.02.657.345 I common_perf_print:       total time =     710.61 ms /    98 tokens
+0.02.657.346 I common_perf_print: unaccounted time =       2.08 ms /   0.3 %      (total - sampling - prompt eval - eval) / (total)
+0.02.657.347 I common_perf_print:    graphs reused =         14
+0.02.657.347 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)

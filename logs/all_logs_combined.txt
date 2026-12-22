@@ -1,0 +1,1373 @@
+====== device_info.txt ======
+=== DEVICE & BUILD INFO ===
+Date: Tue Dec 22 17:53:22 IST 2026
+llama.cpp commit: de66854
+Model: 24053PY09I
+Manufacturer: Xiaomi
+Android version: 16
+SoC/Hardware: SM8635 / pineapple
+CPU cores: 8
+               total        used        free      shared  buff/cache   available
+Mem:           7.1Gi       4.8Gi       329Mi        19Mi       2.1Gi       2.3Gi
+Swap:          8.0Gi       3.5Gi       4.5Gi
+Filesystem       Size Used Avail Use% Mounted on
+/dev/block/dm-61 227G 150G   77G  67% /data/user/0
+-rw-------. 1 u0_a408 u0_a408 469M Dec 22 17:32 /data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q4_k_m.gguf
+-rw-------. 1 u0_a408 u0_a408 645M Dec 22 17:38 /data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q8_0.gguf
+Detected BEST_T for Q4 decode = 4
+====== step4_q4_cold.txt ======
+0.00.006.112 I llama_completion: llama backend init
+0.00.013.318 I llama_completion: load the model and apply lora adapter, if any
+0.00.502.664 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.01.477.752 I cmn          init: llama threadpool init, n_threads = 4
+0.01.604.126 I 
+0.01.604.532 I system_info: n_threads = 4 (n_threads_batch = 4) / 8 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+0.01.604.566 I 
+0.01.604.678 I sampler seed: 2373896162
+0.01.604.687 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.01.604.693 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+0.01.604.694 I generate: n_ctx = 32768, n_batch = 2048, n_predict = 64, n_keep = 0
+0.01.604.694 I 
+Write one polite sentence asking a teacher for more time. 
+
+"Excuse me, could you please extend your class for an extra hour?" 
+
+"Excuse me, could you please extend your class for an extra hour? It would be so much more than I can handle." 
+
+"Excuse me, could you please extend your class for an extra hour? It would
+
+0.02.809.294 I common_perf_print:    sampling time =      16.34 ms
+0.02.809.296 I common_perf_print:    samplers time =      11.01 ms /    75 tokens
+0.02.809.298 I common_perf_print:        load time =    1211.82 ms
+0.02.809.299 I common_perf_print: prompt eval time =      90.03 ms /    11 tokens (    8.18 ms per token,   122.18 tokens per second)
+0.02.809.301 I common_perf_print:        eval time =    1093.91 ms /    63 runs   (   17.36 ms per token,    57.59 tokens per second)
+0.02.809.302 I common_perf_print:       total time =    1205.17 ms /    74 tokens
+0.02.809.303 I common_perf_print: unaccounted time =       4.89 ms /   0.4 %      (total - sampling - prompt eval - eval) / (total)
+0.02.809.304 I common_perf_print:    graphs reused =         62
+0.02.809.305 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)
+====== step4_q4_warm.txt ======
+0.00.001.726 I llama_completion: llama backend init
+0.00.003.072 I llama_completion: load the model and apply lora adapter, if any
+0.00.446.114 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.839.205 I cmn          init: llama threadpool init, n_threads = 4
+0.00.904.782 I 
+0.00.904.892 I system_info: n_threads = 4 (n_threads_batch = 4) / 8 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+0.00.904.892 I 
+0.00.904.990 I sampler seed: 2243491032
+0.00.904.999 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.00.905.004 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+0.00.905.004 I generate: n_ctx = 32768, n_batch = 2048, n_predict = 64, n_keep = 0
+0.00.905.005 I 
+Write one polite sentence asking a teacher for more time. You should express your feelings and show respect to the teacher. You are writing in a formal tone. You are writing in the context of a conversation. Your conversation should be between a student and a teacher. You are expected to use a polite tone. You are expected to show respect to the teacher. You are expected to
+
+0.01.917.771 I common_perf_print:    sampling time =      11.33 ms
+0.01.917.773 I common_perf_print:    samplers time =       6.21 ms /    75 tokens
+0.01.917.774 I common_perf_print:        load time =     568.07 ms
+0.01.917.776 I common_perf_print: prompt eval time =      77.12 ms /    11 tokens (    7.01 ms per token,   142.63 tokens per second)
+0.01.917.777 I common_perf_print:        eval time =     920.40 ms /    63 runs   (   14.61 ms per token,    68.45 tokens per second)
+0.01.917.778 I common_perf_print:       total time =    1012.99 ms /    74 tokens
+0.01.917.780 I common_perf_print: unaccounted time =       4.15 ms /   0.4 %      (total - sampling - prompt eval - eval) / (total)
+0.01.917.780 I common_perf_print:    graphs reused =         62
+0.01.917.781 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)
+====== step4_q8_cold.txt ======
+0.00.005.811 I llama_completion: llama backend init
+0.00.012.064 I llama_completion: load the model and apply lora adapter, if any
+0.00.471.200 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.01.667.115 I cmn          init: llama threadpool init, n_threads = 4
+0.01.741.114 I 
+0.01.741.260 I system_info: n_threads = 4 (n_threads_batch = 4) / 8 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+0.01.741.290 I 
+0.01.741.407 I sampler seed: 574287523
+0.01.741.417 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.01.741.423 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+0.01.741.424 I generate: n_ctx = 32768, n_batch = 2048, n_predict = 64, n_keep = 0
+0.01.741.425 I 
+Write one polite sentence asking a teacher for more time.  
+As a student, I have a lot of assignments to do and I'm really stressed out. I would really appreciate it if you could give me some extra time. It will make a big difference. I really appreciate your help. Please give me some extra time. As a student, I have a lot of assignments
+
+0.02.880.276 I common_perf_print:    sampling time =      11.44 ms
+0.02.880.279 I common_perf_print:    samplers time =       6.17 ms /    75 tokens
+0.02.880.280 I common_perf_print:        load time =    1378.85 ms
+0.02.880.282 I common_perf_print: prompt eval time =      37.81 ms /    11 tokens (    3.44 ms per token,   290.91 tokens per second)
+0.02.880.284 I common_perf_print:        eval time =    1085.35 ms /    63 runs   (   17.23 ms per token,    58.05 tokens per second)
+0.02.880.285 I common_perf_print:       total time =    1139.17 ms /    74 tokens
+0.02.880.286 I common_perf_print: unaccounted time =       4.56 ms /   0.4 %      (total - sampling - prompt eval - eval) / (total)
+0.02.880.287 I common_perf_print:    graphs reused =         62
+0.02.880.288 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)
+====== step4_q8_warm.txt ======
+0.00.003.760 I llama_completion: llama backend init
+0.00.009.319 I llama_completion: load the model and apply lora adapter, if any
+0.00.445.613 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.01.056.959 I cmn          init: llama threadpool init, n_threads = 4
+0.01.116.724 I 
+0.01.116.841 I system_info: n_threads = 4 (n_threads_batch = 4) / 8 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+0.01.116.842 I 
+0.01.116.968 I sampler seed: 1335537980
+0.01.116.981 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.01.116.987 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+0.01.116.987 I generate: n_ctx = 32768, n_batch = 2048, n_predict = 64, n_keep = 0
+0.01.116.988 I 
+Write one polite sentence asking a teacher for more time. 
+
+I appreciate you being available to answer my questions for me. However, I'm feeling overwhelmed with the number of emails and assignments that I have to handle. Is there any time you have available to answer my questions now? I would greatly appreciate it if you could provide more time to help me out. I'm truly
+
+0.02.199.037 I common_perf_print:    sampling time =      11.28 ms
+0.02.199.039 I common_perf_print:    samplers time =       6.12 ms /    75 tokens
+0.02.199.040 I common_perf_print:        load time =     782.45 ms
+0.02.199.042 I common_perf_print: prompt eval time =      33.90 ms /    11 tokens (    3.08 ms per token,   324.49 tokens per second)
+0.02.199.044 I common_perf_print:        eval time =    1032.92 ms /    63 runs   (   16.40 ms per token,    60.99 tokens per second)
+0.02.199.045 I common_perf_print:       total time =    1082.32 ms /    74 tokens
+0.02.199.047 I common_perf_print: unaccounted time =       4.23 ms /   0.4 %      (total - sampling - prompt eval - eval) / (total)
+0.02.199.047 I common_perf_print:    graphs reused =         62
+0.02.199.048 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)
+====== q4_bench.json ======
+[
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "model_type": "qwen2 1B Q4_K - Medium",
+    "model_size": 485452288,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 1,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 128,
+    "n_gen": 0,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:28:25Z",
+    "avg_ns": 3242417846,
+    "stddev_ns": 387416626,
+    "avg_ts": 39.880156,
+    "stddev_ts": 5.068005,
+    "samples_ns": [ 2803287811, 3388055520, 3535910207 ],
+    "samples_ts": [ 45.6607, 37.7798, 36.2 ]
+  },
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "model_type": "qwen2 1B Q4_K - Medium",
+    "model_size": 485452288,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 1,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 128,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:28:54Z",
+    "avg_ns": 5063826994,
+    "stddev_ns": 1185720921,
+    "avg_ts": 26.343041,
+    "stddev_ts": 6.858105,
+    "samples_ns": [ 6060767654, 3752635259, 5378078071 ],
+    "samples_ts": [ 21.1194, 34.1094, 23.8003 ]
+  },
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "model_type": "qwen2 1B Q4_K - Medium",
+    "model_size": 485452288,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 128,
+    "n_gen": 0,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:29:11Z",
+    "avg_ns": 1571910572,
+    "stddev_ns": 113146890,
+    "avg_ts": 81.723935,
+    "stddev_ts": 6.134432,
+    "samples_ns": [ 1643327499, 1441455416, 1630948801 ],
+    "samples_ts": [ 77.8907, 88.7991, 78.4819 ]
+  },
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "model_type": "qwen2 1B Q4_K - Medium",
+    "model_size": 485452288,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 128,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:29:17Z",
+    "avg_ns": 3436294755,
+    "stddev_ns": 500569901,
+    "avg_ts": 37.742075,
+    "stddev_ts": 5.073032,
+    "samples_ns": [ 3134093801, 4014099061, 3160691405 ],
+    "samples_ts": [ 40.8412, 31.8876, 40.4975 ]
+  },
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "model_type": "qwen2 1B Q4_K - Medium",
+    "model_size": 485452288,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 4,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 128,
+    "n_gen": 0,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:29:28Z",
+    "avg_ns": 940506822,
+    "stddev_ns": 7128326,
+    "avg_ts": 136.102057,
+    "stddev_ts": 1.033978,
+    "samples_ns": [ 946741666, 942043124, 932735677 ],
+    "samples_ts": [ 135.201, 135.875, 137.231 ]
+  },
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "model_type": "qwen2 1B Q4_K - Medium",
+    "model_size": 485452288,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 4,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 128,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:29:31Z",
+    "avg_ns": 2584403680,
+    "stddev_ns": 816097967,
+    "avg_ts": 52.516502,
+    "stddev_ts": 14.232953,
+    "samples_ns": [ 2026129739, 2206073125, 3521008176 ],
+    "samples_ts": [ 63.1746, 58.0216, 36.3532 ]
+  },
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "model_type": "qwen2 1B Q4_K - Medium",
+    "model_size": 485452288,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 6,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 128,
+    "n_gen": 0,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:29:39Z",
+    "avg_ns": 873103246,
+    "stddev_ns": 14277553,
+    "avg_ts": 146.629671,
+    "stddev_ts": 2.399828,
+    "samples_ns": [ 873522187, 887166718, 858620833 ],
+    "samples_ts": [ 146.533, 144.28, 149.076 ]
+  },
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "model_type": "qwen2 1B Q4_K - Medium",
+    "model_size": 485452288,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 6,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 128,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:29:43Z",
+    "avg_ns": 3420991214,
+    "stddev_ns": 680956754,
+    "avg_ts": 38.507878,
+    "stddev_ts": 8.263136,
+    "samples_ns": [ 3562100103, 4020338488, 2680535051 ],
+    "samples_ts": [ 35.9339, 31.8381, 47.7517 ]
+  }
+]
+====== q8_bench.json ======
+[
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q8_0.gguf",
+    "model_type": "qwen2 1B Q8_0",
+    "model_size": 669763072,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 1,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 128,
+    "n_gen": 0,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:33:03Z",
+    "avg_ns": 916689704,
+    "stddev_ns": 227023274,
+    "avg_ts": 144.813513,
+    "stddev_ts": 31.378352,
+    "samples_ns": [ 1178829062, 786955365, 784284687 ],
+    "samples_ts": [ 108.582, 162.652, 163.206 ]
+  },
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q8_0.gguf",
+    "model_type": "qwen2 1B Q8_0",
+    "model_size": 669763072,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 1,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 128,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:33:10Z",
+    "avg_ns": 3161818731,
+    "stddev_ns": 899572293,
+    "avg_ts": 42.452586,
+    "stddev_ts": 10.385817,
+    "samples_ns": [ 4200002498, 2672072343, 2613381353 ],
+    "samples_ts": [ 30.4762, 47.9029, 48.9787 ]
+  },
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q8_0.gguf",
+    "model_type": "qwen2 1B Q8_0",
+    "model_size": 669763072,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 128,
+    "n_gen": 0,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:33:30Z",
+    "avg_ns": 402836492,
+    "stddev_ns": 156052,
+    "avg_ts": 317.746815,
+    "stddev_ts": 0.121031,
+    "samples_ns": [ 402690312, 402822864, 402996302 ],
+    "samples_ts": [ 317.862, 317.758, 317.621 ]
+  },
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q8_0.gguf",
+    "model_type": "qwen2 1B Q8_0",
+    "model_size": 669763072,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 2,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 128,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:33:32Z",
+    "avg_ns": 2610027898,
+    "stddev_ns": 508140847,
+    "avg_ts": 50.186654,
+    "stddev_ts": 8.826845,
+    "samples_ns": [ 2273086405, 3194503384, 2362493905 ],
+    "samples_ts": [ 56.3111, 40.0688, 54.18 ]
+  },
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q8_0.gguf",
+    "model_type": "qwen2 1B Q8_0",
+    "model_size": 669763072,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 4,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 128,
+    "n_gen": 0,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:33:49Z",
+    "avg_ns": 521006111,
+    "stddev_ns": 129068440,
+    "avg_ts": 255.334429,
+    "stddev_ts": 58.875627,
+    "samples_ns": [ 413439948, 664124531, 485453854 ],
+    "samples_ts": [ 309.598, 192.735, 263.671 ]
+  },
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q8_0.gguf",
+    "model_type": "qwen2 1B Q8_0",
+    "model_size": 669763072,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 4,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 128,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:33:59Z",
+    "avg_ns": 3034599617,
+    "stddev_ns": 740805498,
+    "avg_ts": 43.731374,
+    "stddev_ts": 9.557721,
+    "samples_ns": [ 3879025519, 2494058906, 2730714426 ],
+    "samples_ts": [ 32.998, 51.322, 46.8742 ]
+  },
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q8_0.gguf",
+    "model_type": "qwen2 1B Q8_0",
+    "model_size": 669763072,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 6,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 128,
+    "n_gen": 0,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:34:21Z",
+    "avg_ns": 451854010,
+    "stddev_ns": 223668153,
+    "avg_ts": 355.774965,
+    "stddev_ts": 224.694841,
+    "samples_ns": [ 208841406, 649097344, 497623281 ],
+    "samples_ts": [ 612.905, 197.197, 257.223 ]
+  },
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q8_0.gguf",
+    "model_type": "qwen2 1B Q8_0",
+    "model_size": 669763072,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 6,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 128,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:34:27Z",
+    "avg_ns": 4092554807,
+    "stddev_ns": 954711360,
+    "avg_ts": 32.588062,
+    "stddev_ts": 8.470634,
+    "samples_ns": [ 4356622811, 3033603957, 4887437654 ],
+    "samples_ts": [ 29.3806, 42.194, 26.1896 ]
+  }
+]
+====== q4_ttft.json ======
+[
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "model_type": "qwen2 1B Q4_K - Medium",
+    "model_size": 485452288,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 4,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 20,
+    "n_gen": 0,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:39:18Z",
+    "avg_ns": 255237430,
+    "stddev_ns": 111955428,
+    "avg_ts": 93.924078,
+    "stddev_ts": 53.599757,
+    "samples_ns": [ 128528646, 296395416, 340788230 ],
+    "samples_ts": [ 155.607, 67.4774, 58.6875 ]
+  },
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "model_type": "qwen2 1B Q4_K - Medium",
+    "model_size": 485452288,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 4,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 100,
+    "n_gen": 0,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:39:20Z",
+    "avg_ns": 1224011700,
+    "stddev_ns": 12873492,
+    "avg_ts": 81.704613,
+    "stddev_ts": 0.862455,
+    "samples_ns": [ 1227133385, 1235037187, 1209864530 ],
+    "samples_ts": [ 81.4907, 80.9692, 82.6539 ]
+  },
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "model_type": "qwen2 1B Q4_K - Medium",
+    "model_size": 485452288,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 4,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 300,
+    "n_gen": 0,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:39:34Z",
+    "avg_ns": 3527889478,
+    "stddev_ns": 177399418,
+    "avg_ts": 85.184325,
+    "stddev_ts": 4.404531,
+    "samples_ns": [ 3649848593, 3609440728, 3324379114 ],
+    "samples_ts": [ 82.1952, 83.1154, 90.2424 ]
+  }
+]
+====== q8_ttft.json ======
+[
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q8_0.gguf",
+    "model_type": "qwen2 1B Q8_0",
+    "model_size": 669763072,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 4,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 20,
+    "n_gen": 0,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:42:40Z",
+    "avg_ns": 59843229,
+    "stddev_ns": 1174778,
+    "avg_ts": 334.292527,
+    "stddev_ts": 6.569047,
+    "samples_ns": [ 61001042, 58652239, 59876407 ],
+    "samples_ts": [ 327.863, 340.993, 334.021 ]
+  },
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q8_0.gguf",
+    "model_type": "qwen2 1B Q8_0",
+    "model_size": 669763072,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 4,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 100,
+    "n_gen": 0,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:42:40Z",
+    "avg_ns": 312325850,
+    "stddev_ns": 131879318,
+    "avg_ts": 375.480128,
+    "stddev_ts": 198.758712,
+    "samples_ns": [ 349803125, 421410312, 165764115 ],
+    "samples_ts": [ 285.875, 237.298, 603.267 ]
+  },
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q8_0.gguf",
+    "model_type": "qwen2 1B Q8_0",
+    "model_size": 669763072,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 4,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 300,
+    "n_gen": 0,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:42:43Z",
+    "avg_ns": 1040223280,
+    "stddev_ns": 79700452,
+    "avg_ts": 289.560878,
+    "stddev_ts": 22.750141,
+    "samples_ns": [ 1110405416, 953576301, 1056688124 ],
+    "samples_ts": [ 270.172, 314.605, 283.906 ]
+  }
+]
+====== step6_verify_q4.txt ======
+0.00.007.148 I llama_completion: llama backend init
+0.00.010.749 I llama_completion: load the model and apply lora adapter, if any
+0.03.135.204 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.03.690.275 I cmn          init: llama threadpool init, n_threads = 4
+0.03.755.953 I 
+0.03.756.235 I system_info: n_threads = 4 (n_threads_batch = 4) / 8 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+0.03.756.272 I 
+0.03.756.845 I sampler seed: 3159749631
+0.03.756.874 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.03.756.880 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+0.03.756.881 I generate: n_ctx = 32768, n_batch = 2048, n_predict = 16, n_keep = 0
+0.03.756.882 I 
+Rewrite the following casual message into a clear and professional email to a university professor explaining why the team needs two additional days to complete the mobile benchmarking assignment. Mention that we are running on-device inference tests across multiple thread counts, verifying time to first token, measuring peak memory usage under real Android constraints, and checking whether thermal throttling affects sustained generation speed when users send back-to-back messages on an offline keyboard. Include the details of the assignment, the deadlines, and the impact on the team
+
+0.05.025.421 I common_perf_print:    sampling time =       3.35 ms
+0.05.025.423 I common_perf_print:    samplers time =       1.54 ms /    99 tokens
+0.05.025.424 I common_perf_print:        load time =     927.12 ms
+0.05.025.427 I common_perf_print: prompt eval time =     891.13 ms /    83 tokens (   10.74 ms per token,    93.14 tokens per second)
+0.05.025.428 I common_perf_print:        eval time =     223.93 ms /    15 runs   (   14.93 ms per token,    66.99 tokens per second)
+0.05.025.429 I common_perf_print:       total time =    1120.59 ms /    98 tokens
+0.05.025.431 I common_perf_print: unaccounted time =       2.18 ms /   0.2 %      (total - sampling - prompt eval - eval) / (total)
+0.05.025.431 I common_perf_print:    graphs reused =         14
+0.05.025.432 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)
+====== step6_verify_q8.txt ======
+0.00.001.846 I llama_completion: llama backend init
+0.00.003.173 I llama_completion: load the model and apply lora adapter, if any
+0.00.506.419 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.01.857.274 I cmn          init: llama threadpool init, n_threads = 4
+0.01.921.835 I 
+0.01.922.061 I system_info: n_threads = 4 (n_threads_batch = 4) / 8 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+0.01.922.085 I 
+0.01.922.686 I sampler seed: 1232999982
+0.01.922.708 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.01.922.715 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+0.01.922.716 I generate: n_ctx = 32768, n_batch = 2048, n_predict = 16, n_keep = 0
+0.01.922.716 I 
+Rewrite the following casual message into a clear and professional email to a university professor explaining why the team needs two additional days to complete the mobile benchmarking assignment. Mention that we are running on-device inference tests across multiple thread counts, verifying time to first token, measuring peak memory usage under real Android constraints, and checking whether thermal throttling affects sustained generation speed when users send back-to-back messages on an offline keyboard. Include in the email the specific constraints and benefits of the work and how it align
+
+0.02.657.337 I common_perf_print:    sampling time =       3.30 ms
+0.02.657.338 I common_perf_print:    samplers time =       1.56 ms /    99 tokens
+0.02.657.340 I common_perf_print:        load time =    1208.62 ms
+0.02.657.342 I common_perf_print: prompt eval time =     398.31 ms /    83 tokens (    4.80 ms per token,   208.38 tokens per second)
+0.02.657.344 I common_perf_print:        eval time =     306.92 ms /    15 runs   (   20.46 ms per token,    48.87 tokens per second)
+0.02.657.345 I common_perf_print:       total time =     710.61 ms /    98 tokens
+0.02.657.346 I common_perf_print: unaccounted time =       2.08 ms /   0.3 %      (total - sampling - prompt eval - eval) / (total)
+0.02.657.347 I common_perf_print:    graphs reused =         14
+0.02.657.347 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)
+====== peak_ram.txt ======
+Q4_K_M_p128_n128_t4 | VmHWM:	  757012 kB
+Q4_K_M_p128_n128_tBest | VmHWM:	  756992 kB
+Q8_0_p128_n128_t4 | VmHWM:	 1236188 kB
+Q8_0_p128_n128_tBest | VmHWM:	 1236212 kB
+Q4_K_M_p512_n128_tBest | VmHWM:	  756836 kB
+====== step8_lang_compare.txt ======
+--- ENGLISH ---
+0.00.003.070 I llama_completion: llama backend init
+0.00.004.372 I llama_completion: load the model and apply lora adapter, if any
+0.00.480.187 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.866.512 I cmn          init: llama threadpool init, n_threads = 4
+0.00.961.879 I 
+0.00.962.075 I system_info: n_threads = 4 (n_threads_batch = 4) / 8 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+0.00.962.076 I 
+0.00.962.385 I sampler seed: 3945980956
+0.00.962.415 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.00.962.422 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+0.00.962.423 I generate: n_ctx = 32768, n_batch = 2048, n_predict = 16, n_keep = 0
+0.00.962.424 I 
+Rewrite politely: On Monday, scientists from the Stanford University School of Medicine announced the invention of a new diagnostic tool that can sort cells by type. In the past, scientists had to separate cells by their size, shape, and
+
+0.01.476.896 I common_perf_print:    sampling time =       3.28 ms
+0.01.476.897 I common_perf_print:    samplers time =       1.57 ms /    46 tokens
+0.01.476.899 I common_perf_print:        load time =     603.15 ms
+0.01.476.901 I common_perf_print: prompt eval time =     231.66 ms /    30 tokens (    7.72 ms per token,   129.50 tokens per second)
+0.01.476.903 I common_perf_print:        eval time =     278.06 ms /    15 runs   (   18.54 ms per token,    53.94 tokens per second)
+0.01.476.904 I common_perf_print:       total time =     515.02 ms /    45 tokens
+0.01.476.906 I common_perf_print: unaccounted time =       2.02 ms /   0.4 %      (total - sampling - prompt eval - eval) / (total)
+0.01.476.906 I common_perf_print:    graphs reused =         14
+0.01.476.907 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)
+--- HINDI ---
+0.00.001.846 I llama_completion: llama backend init
+0.00.003.130 I llama_completion: load the model and apply lora adapter, if any
+0.00.553.443 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.01.029.417 I cmn          init: llama threadpool init, n_threads = 4
+0.01.111.182 I 
+0.01.111.324 I system_info: n_threads = 4 (n_threads_batch = 4) / 8 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+0.01.111.371 I 
+0.01.111.719 I sampler seed: 4106480371
+0.01.111.729 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.01.111.736 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+0.01.111.737 I generate: n_ctx = 32768, n_batch = 2048, n_predict = 16, n_keep = 0
+0.01.111.738 I 
+Rewrite politely: सोमवार को, स्टैनफोर्ड यूनिवर्सिटी स्कूल ऑफ मेडिसिन के वैज्ञानिकों ने एक नए नैदानिक उपकरण के आविष्कार की घोषणा की जो कोशिकाओं को प्रकार के अनुसार अलग कर सकता है।
+
+This text is already very clear and concise. 
+
+The text is about the
+
+0.02.993.670 I common_perf_print:    sampling time =       3.43 ms
+0.02.993.671 I common_perf_print:    samplers time =       1.52 ms /   170 tokens
+0.02.993.673 I common_perf_print:        load time =     720.33 ms
+0.02.993.674 I common_perf_print: prompt eval time =    1645.46 ms /   154 tokens (   10.68 ms per token,    93.59 tokens per second)
+0.02.993.676 I common_perf_print:        eval time =     231.67 ms /    15 runs   (   15.44 ms per token,    64.75 tokens per second)
+0.02.993.677 I common_perf_print:       total time =    1882.49 ms /   169 tokens
+0.02.993.679 I common_perf_print: unaccounted time =       1.93 ms /   0.1 %      (total - sampling - prompt eval - eval) / (total)
+0.02.993.679 I common_perf_print:    graphs reused =         14
+0.02.993.680 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)
+--- MARATHI ---
+0.00.003.988 I llama_completion: llama backend init
+0.00.005.260 I llama_completion: load the model and apply lora adapter, if any
+0.00.542.895 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.928.898 I cmn          init: llama threadpool init, n_threads = 4
+0.00.996.869 I 
+0.00.996.989 I system_info: n_threads = 4 (n_threads_batch = 4) / 8 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | OPENMP = 1 | REPACK = 1 | 
+0.00.996.989 I 
+0.00.997.276 I sampler seed: 3692697138
+0.00.997.323 I sampler params: 
+	repeat_last_n = 64, repeat_penalty = 1.000, frequency_penalty = 0.000, presence_penalty = 0.000
+	dry_multiplier = 0.000, dry_base = 1.750, dry_allowed_length = 2, dry_penalty_last_n = 64
+	top_k = 40, top_p = 0.950, min_p = 0.050, xtc_probability = 0.000, xtc_threshold = 0.100, typical_p = 1.000, top_n_sigma = -1.000, temp = 0.800
+	mirostat = 0, mirostat_lr = 0.100, mirostat_ent = 5.000, adaptive_target = -1.000, adaptive_decay = 0.900
+0.00.997.329 I sampler chain: logits -> ?penalties -> ?dry -> ?top-n-sigma -> top-k -> ?typical -> top-p -> min-p -> ?xtc -> temp-ext -> dist 
+0.00.997.330 I generate: n_ctx = 32768, n_batch = 2048, n_predict = 16, n_keep = 0
+0.00.997.331 I 
+Rewrite politely: सोमवारी, स्टॅनफोर्ड युनिव्हर्सिटी स्कूल ऑफ मेडिसिनमधील शास्त्रज्ञांनी एका नवीन निदान साधनाच्या शोधाची घोषणा केली जी पेशींना प्रकारानुसार वेगळे करू शकते. सोमवारी मध्ये स्ट�
+
+0.02.296.893 I common_perf_print:    sampling time =       3.38 ms
+0.02.296.894 I common_perf_print:    samplers time =       1.58 ms /   166 tokens
+0.02.296.897 I common_perf_print:        load time =     586.52 ms
+0.02.296.899 I common_perf_print: prompt eval time =    1014.54 ms /   150 tokens (    6.76 ms per token,   147.85 tokens per second)
+0.02.296.901 I common_perf_print:        eval time =     280.43 ms /    15 runs   (   18.70 ms per token,    53.49 tokens per second)
+0.02.296.902 I common_perf_print:       total time =    1300.03 ms /   165 tokens
+0.02.296.903 I common_perf_print: unaccounted time =       1.68 ms /   0.1 %      (total - sampling - prompt eval - eval) / (total)
+0.02.296.904 I common_perf_print:    graphs reused =         14
+0.02.296.905 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)
+====== heat_test.json ======
+[
+  {
+    "build_commit": "de66854",
+    "build_number": 1,
+    "cpu_info": "CPU",
+    "gpu_info": "",
+    "backends": "CPU",
+    "model_filename": "/data/data/com.termux/files/home/models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "model_type": "qwen2 1B Q4_K - Medium",
+    "model_size": 485452288,
+    "model_n_params": 630167424,
+    "n_batch": 2048,
+    "n_ubatch": 512,
+    "n_threads": 4,
+    "cpu_mask": "0x0",
+    "cpu_strict": false,
+    "poll": 50,
+    "type_k": "f16",
+    "type_v": "f16",
+    "n_gpu_layers": -1,
+    "n_cpu_moe": 0,
+    "split_mode": "layer",
+    "main_gpu": 0,
+    "no_kv_offload": false,
+    "flash_attn": -1,
+    "devices": "auto",
+    "tensor_split": "0.00",
+    "tensor_buft_overrides": "none",
+    "load_mode": "auto",
+    "lazy_mode": "auto",
+    "embeddings": false,
+    "no_op_offload": 0,
+    "no_host": false,
+    "repack": true,
+    "fit_target": 0,
+    "fit_min_ctx": 0,
+    "n_prompt": 0,
+    "n_gen": 256,
+    "n_depth": 0,
+    "test_time": "2026-12-22T12:50:14Z",
+    "avg_ns": 5945583362,
+    "stddev_ns": 891914301,
+    "avg_ts": 43.873918,
+    "stddev_ts": 6.852010,
+    "samples_ns": [ 5563147030, 4743541560, 6937485049, 5777414894, 6706328279 ],
+    "samples_ts": [ 46.0171, 53.9681, 36.901, 44.3105, 38.1729 ]
+  }
+]
+====== heat_test.txt ======
+| model                          |       size |     params | backend    | threads |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --------------: | -------------------: |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |       4 |           tg256 |         43.87 ± 6.85 |
+
+build: de66854 (1)
+Rep 1: 46.02 tok/s
+Rep 2: 53.97 tok/s
+Rep 3: 36.90 tok/s
+Rep 4: 44.31 tok/s
+Rep 5: 38.17 tok/s
