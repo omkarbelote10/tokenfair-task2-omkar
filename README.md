@@ -58,9 +58,9 @@ All measurements, raw logs, screenshots, and screen recordings were executed dir
 
 ## Screenshots
 
-![Device Info Screenshot](media\screenshots\01_device_info.png)
-![Live Generation Screenshot](media\screenshots\02_live_generation.png)
-![Ram Benchmark Screenshot](media\screenshots\03_benchmark_ram.png)
+![Device Info Screenshot](media/screenshots/01_device_info.png)
+![Live Generation Screenshot](media/screenshots/02_live_generation.png)
+![Ram Benchmark Screenshot](media/screenshots/03_benchmark_ram.png)
 
 ## Video Link
 
