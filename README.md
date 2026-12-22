@@ -55,6 +55,14 @@ Per the ground rules, AI assistance (Google Gemini) was used for:
 
 All measurements, raw logs, screenshots, and screen recordings were executed directly on my own Xiaomi 14 Civi phone, and every command and result was verified manually.
 
-## Time Spent
 
-- **Total time:** ~3.5 hours (Termux setup, targeted build & model downloads: ~40 min; automated benchmark execution & cooldowns: ~65 min; media capture: ~15 min; data verification, charting, report writing & viva prep: ~90 min).
+## Screenshots
+
+![Device Info Screenshot](./media\screenshots\01_device_info.png)
+![Live Generation Screenshot](./media\screenshots\02_live_generation.png)
+![Ram Benchmark Screenshot](./media\screenshots\03_benchmark_ram.png)
+
+## Video Link
+
+[![Click Here](https://youtube.com)](https://youtube.com)
+
