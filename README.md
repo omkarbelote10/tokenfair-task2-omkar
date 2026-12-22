@@ -64,5 +64,5 @@ All measurements, raw logs, screenshots, and screen recordings were executed dir
 
 ## Video Link
 
-[![Click Here]](https://drive.google.com/drive/folders/1XPg2DoU95mjPuP1krZ_hsc6Etv6An00A?usp=sharing)
+![Click Here](https://drive.google.com/drive/folders/1XPg2DoU95mjPuP1krZ_hsc6Etv6An00A?usp=sharing)
 
